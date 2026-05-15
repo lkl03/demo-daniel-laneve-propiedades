@@ -1,2 +1,7 @@
-# demo-daniel-laneve-propiedades
-Demo web para Daniel Laneve Propiedades — diseñada por eterlab.
+# Daniel Laneve Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
